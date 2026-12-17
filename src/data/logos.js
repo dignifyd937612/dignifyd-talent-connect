@@ -69,7 +69,7 @@ export const collaborations = [
   { src: indigo, alt: "IndiGo" },
   { src: radical_minds, alt: "Radical Minds" },
   { src: radius, alt: "Radius" },
-  { src: imz_2, alt: "IMZ" },
+  // { src: imz_2, alt: "IMZ" },
   { src: intense, alt: "Intense" },
   { src: igt_2, alt: "IGT" },
 ];
@@ -96,7 +96,7 @@ export const partnersLogos = [
   { src: indigo, alt: "IndiGo" },
   { src: radical_minds, alt: "Radical Minds" },
   { src: radius, alt: "Radius" },
-  { src: imz_2, alt: "IMZ" },
+  // { src: imz_2, alt: "IMZ" },
   { src: intense, alt: "Intense" },
   { src: igt_2, alt: "IGT" },
 ];
@@ -150,7 +150,7 @@ export const lightLogos = [
   { src: light_indigo, alt: "IndiGo" },
   { src: light_radical_minds, alt: "Radical Minds" },
   { src: light_radius, alt: "Radius" },
-  { src: light_imz_2, alt: "IMZ" },
+  // { src: light_imz_2, alt: "IMZ" },
   { src: light_intense, alt: "Intense" },
   { src: light_igt_2, alt: "IGT" },
 ];
